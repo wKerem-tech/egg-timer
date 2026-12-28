@@ -1,0 +1,11 @@
+{
+  "egg-timer.started": "%s: %s",
+  "egg-timer.done": "%s hazır!",
+  "egg-timer.late": "Sen yokken %s hazır oldu",
+  "egg-timer.none": "Çalışan zamanlayıcı yok",
+  "egg-timer.stopped": "%s durduruldu",
+  "egg-timer.unknown": "%s adında zamanlayıcı yok",
+  "egg-timer.bad": "\"%s\" kısmını anlamadım. 10m, 90s veya 1h30m dene.",
+  "egg-timer.name": "Zamanlayıcı",
+  "egg-timer.many": "Şimdilik bu kadar zamanlayıcı yeter"
+}

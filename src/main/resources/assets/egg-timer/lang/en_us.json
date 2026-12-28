@@ -1,0 +1,11 @@
+{
+  "egg-timer.started": "%s: %s",
+  "egg-timer.done": "%s is ready!",
+  "egg-timer.late": "%s was ready while you were away",
+  "egg-timer.none": "No timers are running",
+  "egg-timer.stopped": "Stopped %s",
+  "egg-timer.unknown": "There is no timer called %s",
+  "egg-timer.bad": "I do not understand \"%s\". Try 10m, 90s or 1h30m.",
+  "egg-timer.name": "Timer",
+  "egg-timer.many": "That is enough timers for now"
+}

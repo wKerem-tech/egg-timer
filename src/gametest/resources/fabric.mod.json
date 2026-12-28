@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "id": "egg-timer-test",
+  "version": "1.0.0",
+  "name": "Egg Timer play test",
+  "environment": "client",
+  "entrypoints": {
+    "fabric-client-gametest": [
+      "io.github.wkeremtech.eggtimer.test.PlayTest"
+    ]
+  },
+  "depends": {
+    "egg-timer": "*"
+  }
+}

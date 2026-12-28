@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "id": "egg-timer",
+  "version": "${version}",
+  "name": "Egg Timer",
+  "description": "Kitchen timers for Minecraft: get a ping when the furnace, the crops or your tea is ready.",
+  "authors": [
+    "wKerem-tech"
+  ],
+  "contact": {
+    "homepage": "https://github.com/wKerem-tech/egg-timer",
+    "sources": "https://github.com/wKerem-tech/egg-timer",
+    "issues": "https://github.com/wKerem-tech/egg-timer/issues"
+  },
+  "license": "MIT",
+  "icon": "assets/egg-timer/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": [
+      "io.github.wkeremtech.eggtimer.EggTimer"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.1",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
