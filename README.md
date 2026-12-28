@@ -4,6 +4,8 @@
 
 Kitchen timers for Minecraft: get a ping when the furnace, the crops or your tea is ready.
 
+![Screenshot](docs/screenshot.png)
+
 ## What it does
 
 - `/timer 10m furnace` starts one, `/timer 1h30m`, `/timer 90s` and `/timer 5` (minutes) work too.
